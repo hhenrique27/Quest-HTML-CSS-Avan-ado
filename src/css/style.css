@@ -12,12 +12,6 @@ body {
   min-height: 100vh;
 }
 
-@media (max-width: 768px) {
-  body {
-    background-image: url(../images/bg-mobile.svg);
-  }
-}
-
 .header {
   flex: 1;
 }
@@ -32,16 +26,6 @@ body {
 
 .header .logo img {
   max-width: 200px;
-}
-
-@media (max-width: 768px) {
-  .header .logo {
-    padding: 50px 60px;
-  }
-
-  .header .logo img {
-    max-width: 250px;
-  }
 }
 
 .main {
@@ -94,41 +78,6 @@ button {
   cursor: pointer;
 }
 
-@media (max-width: 768px) {
-  .item {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 4rem;
-  }
-
-  .item .mockups {
-    max-width: 650px;
-  }
-
-  .item .info {
-    align-items: center;
-    text-align: center;
-    max-width: 600px;
-    line-height: 1.5;
-    gap: 25px;
-  }
-
-  .item .info h1 {
-    font-size: 4.5rem;
-  }
-
-  .item .info p {
-    font-size: 3.2rem;
-  }
-
-  .item .info .btn-register {
-    align-self: center;
-    padding: 2rem 15rem;
-    font-size: 2.5rem;
-  }
-}
-
 .footer {
   display: flex;
   justify-content: flex-end;
@@ -159,17 +108,4 @@ button {
 .footer nav .social li a:hover {
   border-color: hsl(300, 69%, 71%);
   color: hsl(306, 82%, 63%);
-}
-
-@media (max-width: 768px) {
-  .footer {
-    justify-content: center;
-  }
-
-  .footer nav .social li a {
-    width: 60px;
-    height: 60px;
-    border-width: 2px;
-    font-size: 3rem;
-  }
 }

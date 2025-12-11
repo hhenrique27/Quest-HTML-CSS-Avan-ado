@@ -1,0 +1,67 @@
+@media (max-width: 768px) {
+
+    body {
+        background-image: url(../images/bg-mobile.svg);
+        padding: 0 2rem;
+    }
+
+    .header .logo {
+        padding: 40px 20px;
+    }
+
+    .header .logo img {
+        max-width: 150px;
+    }
+
+    .main {
+        margin-top: 2rem;
+        text-align: center;
+    }
+
+    .item {
+        flex-direction: column;
+        align-items: center;
+        gap: 4rem;
+    }
+
+    .item .mockups img {
+        max-width: 300px;
+        width: 100%;
+    }
+
+    .item .info {
+        align-items: center;
+        max-width: 90%;
+    }
+
+    .item .info h1 {
+        font-size: 2.6rem;
+    }
+
+    .item .info p {
+        font-size: 1.4rem;
+    }
+
+    .item .info .btn-register {
+        width: 100%;
+        align-self: center;
+        max-width: 25rem;
+        height: 5rem;
+        font-size: 1.6rem;
+    }
+
+    .footer {
+        justify-content: center;
+    }
+
+    .footer nav .social {
+        margin: 4rem 0;
+        gap: 10px;
+    }
+
+    .footer nav .social a {
+        width: 35px;
+        height: 35px;
+        font-size: 1.6rem;
+    }
+}
